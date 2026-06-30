@@ -1,0 +1,152 @@
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --btn-bg: #e4e6eb;
+    --btn-text: #050505;
+    --accent-color: #007bff;
+}
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    height: 100vh;
+}
+
+body.dark-mode {
+    --bg-color: #18191a;
+    --text-color: #e4e6eb;
+    --card-bg: #242526;
+    --btn-bg: #3a3b3c;
+    --btn-text: #e4e6eb;
+}
+
+.main-container{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.sidebar{
+    position: absolute;
+    top: 50%;
+    right: 60px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.fan-container {
+    position: absolute;
+    /* eta bujhteci na */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    font-size: 120px;
+}
+.fan{
+    transform-origin: center;
+}
+.btn-group{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.btn{
+    border: none;
+    width: 100%;
+    padding: 7px;
+    border-radius: 8px;
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+.btn:hover{
+    opacity: 0.8;
+}
+
+#likebtn, #countbtn {
+    text-align: center;
+}
+
+@keyframes spin {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg); }
+}
+
+.spinning {
+    animation: spin 0.5s linear infinite;
+}
+
+.traffic-section{
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.traffic-light{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.light{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    transition: background-color 0.8s;
+}
+#redlight{
+    background-color: darkred;
+}
+#yellowlight{
+    background-color: rgb(118, 87, 9);
+}
+#greenlight{
+    background-color: darkgreen;
+}
+#redlight.on{
+    background-color: red;
+}
+#yellowlight.on{
+    background-color: yellow;
+}
+#greenlight.on{
+    background-color: rgb(0, 207, 0);
+}
+
+.name-section{
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#nameinput{
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+#submitbtn {
+    width: auto;
+    padding: 10px 30px;
+}

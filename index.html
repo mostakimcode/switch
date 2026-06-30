@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="fan-container">
+            <i class="fa-solid fa-fan fan" ></i>
+        </div>
+        <div class="sidebar">
+            <div class="btn-group">
+                <div id="themebtn">
+                    <button class="btn">🌙</button>
+                </div>
+                <div id="fanbtn">
+                    <button class="btn">🌀</button>
+                </div>
+                <div id="trafficbtn">
+                    <button class="btn">🚦</button>
+                </div>
+                <div id="likebtn">
+                    <button class="btn"><i class="fa-regular fa-heart" id="heart"></i></button>
+                    <span id="likecount">0</span>
+                </div>
+                <div  id="countbtn">
+                    <button class="btn">+1</button>
+                    <span id="clickcount">0</span>
+                </div>
+                <div id="resetbtn">
+                    <button class="btn">Reset</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="traffic-section">
+        <div class="traffic-light">
+            <div class="light" id="redlight"></div>
+            <div class="light" id="yellowlight"></div>
+            <div class="light" id="greenlight"></div>
+        </div>
+    </div>
+    <div class="name-section">
+        <input type="text" id="nameinput" placeholder="Enter your name:">
+        <button class="btn" id="submitbtn">Submit</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
